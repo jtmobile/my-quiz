@@ -13,7 +13,7 @@
 
         const tKategori = 'SKD CPNS';
         const tInfoA = 'Pastikan setiap soal telah terjawab dan sudah diperiksa kembali sebelum menekan tombol Selesai.';
-        const tInfoB = 'Bank Soal ini dirancang khusus untuk persiapan Seleksi SKD CPNS 2026/2027 (Guru & Tendik) sesuai standar CAT BKN.';
+        const tInfoB = 'Bank Soal ini dirancang khusus untuk persiapan Seleksi SKD CPNS sesuai standar CAT BKN.';
         const tInfoC = 'Periksalah kembali hasil kunci jawaban dan pembahasan untuk memperdalam pemahaman materi ujian.';
         const tInfoD = 'Periksa kembali setiap kunci jawaban dan pemabahasan pada aplikasi <b>JTPediaQuiz</b> ini dari berbagai sumber (lain)';
         
@@ -32,7 +32,7 @@
             if(SelectQuXYZ==='ALL'){
                 selectALL();
                 textdesc.innerHTML = `${descALL} Tes Wawasan Kebangsaan (TWK), Tes Intelegensi Umum (TIU), dan Tes Karakteristik Pribadi (TKP)`;
-                texresult.textContent = `Evaluasi Pencapaian Skor ${tKategori} (TWK, TIU, dan TKP) 2026/2027.`;
+                texresult.textContent = `Evaluasi Pencapaian Skor ${tKategori} (TWK, TIU, dan TKP).`;
             } else {
                 if(SelectQuXYZ==='TWK'){
                     selectTWK();
@@ -44,7 +44,7 @@
                     selectTKP();
                     textdesc.innerHTML = `${descALL} ${descC}`;
                 }
-                texresult.textContent = `Evaluasi Pencapaian Skor ${tKategori} (${SelectQuXYZ}) 2026/2027.`;
+                texresult.textContent = `Evaluasi Pencapaian Skor ${tKategori} (${SelectQuXYZ}).`;
             }
         });
 
