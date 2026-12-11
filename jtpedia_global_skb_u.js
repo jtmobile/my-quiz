@@ -11,8 +11,8 @@
         const tKategori = 'SKB CPNS';
         const SelectedQuizA = 'SD';
         const SelectedQuizB = 'SMP';
-        const SelectedQuizC = 'SMA/MA';
-        const SelectedQuizD = 'SMK/MAK';
+        const SelectedQuizC = 'SMA';
+        const SelectedQuizD = 'SMK';
         const SelectedQuizE = 'ALL';
 
         const descALL = `<b>Contoh-contoh Soal</b> Ujian Seleksi Kompetensi Bidang <b>${tKategori}</b> Kompetensi Umum untuk `;
@@ -23,7 +23,7 @@
         const descD = `<span style="color:blue"><b>Guru ${SelectedQuizD}</b></span> ${descMIX}`;
         
         const tInfoA = 'Pastikan setiap soal telah terjawab dan sudah diperiksa kembali sebelum menekan tombol Selesai.';
-        const tInfoB = `Bank Soal ini dirancang khusus untuk persiapan Seleksi ${tKategori} sesuai standar CAT BKN.`;
+        const tInfoB = `Bank Soal ini dirancang khusus untuk persiapan Ujian ${tKategori} Kompetensi Umum sesuai standar CAT BKN.`;
         const tInfoC = 'Periksalah kembali hasil kunci jawaban dan pembahasan untuk memperdalam pemahaman materi ujian.';
         const tInfoD = 'Periksa kembali setiap kunci jawaban dan pemabahasan pada aplikasi <b>JTPediaQuiz</b> ini dari berbagai sumber (lain)';
         
@@ -62,13 +62,9 @@
                     textdesc.innerHTML = `${descALL} ${descD}`;
                 }    
 
-                texresult.textContent = `Evaluasi Pencapaian Skor ${tKategori} (Kompetensi Umum) (${SelectQuXYZ}) 2026/2027.`;
+                texresult.textContent = `Evaluasi Pencapaian Skor ${tKategori} (Kompetensi Umum untuk Guru ${SelectQuXYZ})`;
             }
         }
-
-        /* ==========================================================================
-           1. COMPREHENSIVE CPNS QUESTION BANK GENERATOR (500 UNIQUE QUESTIONS)
-           ========================================================================== */
                 
         function generateJTPediaQuestions() {           
             if(SelectQuXYZ===SelectedQuizA){
